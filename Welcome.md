@@ -1,9 +1,0 @@
-# Welcome to the [AllInOne](https://github.com/MohsenYN/AllInOne) Wiki Center!
-### An Open-Source Friendly Analytical Package for Pre-processing Phenotypic Data
-![](https://github.com/MohsenYN/AllInOne/blob/main/inst/app/www/AllInOne.gif)
-
-
-## Table of contents:
-> * [Introduction]
-> * [Be Careful]
-> * [Uploading dataset]
