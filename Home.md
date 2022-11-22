@@ -4,6 +4,6 @@
 
 
 ## Table of contents:
-> * [Introduction]
+> * [Introduction](https://github.com/MohsenYN/AllInOne/wiki/Introduction)
 > * [Be Careful]
 > * [Uploading dataset]
