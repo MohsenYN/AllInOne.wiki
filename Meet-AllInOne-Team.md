@@ -3,12 +3,38 @@
 ![Meet the AllInOne team](https://github.com/MohsenYN/TeamWiki/blob/main/Team.png)
 
 ## Mohsen Yoosefzadeh Najafabadi
+![](https://www.plant.uoguelph.ca/sites/default/files/Mohsen%20Yoosefzadeh%20Najafabadi.jpg)
 
+Mohsen Yoosefzadeh Najafabadi was born and raised in Najafabad, Isfahan, Iran. He did his bachelor's and master's at the University of Tehran, Iran focusing on Horticultural Sciences, and got received his Ph.D. from the University of Guelph working in Plant breeding and computational biology area. Mohsen excelled academically and significantly contributed to research and improving life at U of G. 
+
+"Mohsen is an outstanding graduate student and young researcher who has excellent academic records as an undergraduate and a graduate student," says Eskandari. "I have found him to be an intelligent and self-motivated student who excels at motivating and guiding other members of his team."
+
+Mohsen’s doctoral research focused on phenomics, big data, and genomics for a deep understanding of yield formation in soybean. He developed three reliable artificial intelligence (AI) algorithms to predict the soybean yield in the early growing stage by using phenomics procedures.
+
+His inquisitiveness for seeking knowledge and dedication to academics is evident in his research, as well as his work as a graduate teaching assistant.
+
+“Mohsen has a very strong commitment to supporting and encouraging students further evidenced by the breadth of his extracurricular involvement throughout his Ph.D.,” says Dr. Istvan Rajcan, professor and graduate program coordinator in the Department of Plant Agriculture. “His work was characterized by excellent organization, punctuality, great teaching skills, care and understanding for his students.” 
+
+During his time at U of G, his volunteer efforts and extracurricular activities were exceptional. He held elected roles with the Graduate Students’ Association as vice president internal, the U of G Graduate Student Committee as constitution and by-laws chair, and the Plant Science Symposium (CPSS) chair. 
+
+As an international graduate student, Mohsen identified the need for diverse voices on the Graduate Students’ Association (GSA) board. This representation was essential to further the goals of graduate students. Mohsen advocated for opening two seats for black graduate students on the GSA board – a first in the GSA’s history.
+
+“It is important to amplify voices to ensure no one is feeling othered, no one is feeling alone. [Through these actions, I hope to see others] motivated to continue to strive towards diverse representation,” shares Mohsen.
+
+To add to his extensive volunteer work Mohsen was a U of G Judicial Committee member, Academic Policies and Procedures Committee member, Student Leads and Administration Meetings (SLAM) member, University Centre Board Committee member, Admissions and Progress Board of Graduate Studies member, an International Student Representative for the Graduate Student Council and an executive member of the Department of Plant Agriculture Seminar Series committee. These are among many other volunteer roles that he held, both on-campus and off-campus.
+
+“Dr. Yoosefzadeh Najafabadi is a highly motivated, compelling, and charismatic individual, who truly appreciates the unique responsibilities and opportunities he has been afforded and dedicates himself to support and elevating others,” says Dr. Rebecca Hallett, associate dean of research and graduate studies. “Balancing these immense duties alongside a strong academic record is a tremendous and admirable feat.” 
+
+“Mohsen truly exemplifies all that the D.F. Forster Medal seeks to award,” adds Hallett. "He has demonstrated excellence of the highest caliber in his academic and research activities, and through his extensive service activities Mohsen has demonstrated impressive qualities of leadership and citizenship, as he strives to advance the academic and social goals of graduate students, and advocates for increased diversity and recognition of the unique needs and experiences of others." 
+
+From [OAC Website] (https://www.uoguelph.ca/oac/news/plant-agriculture-student-receives-top-graduate-convocation-award)
 
 ## Ali Rahimi
 
 
 ## Istvan Rajcan
+
+![](https://i1.rgstatic.net/ii/profile.image/272828373139472-1442058761682_Q512/Istvan-Rajcan.jpg)
 
 Istvan Rajcan was born and raised in Novi Sad, Serbia. While he didn’t grow up on a farm, he always enjoyed nature and working in his grandparents’ garden. He also always loved biology and was particularly interested in genetics, even as early as elementary school. 
 
