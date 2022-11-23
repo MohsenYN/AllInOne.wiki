@@ -5,6 +5,6 @@
 
 ## Table of contents:
 > * [Introduction](https://github.com/MohsenYN/AllInOne/wiki/Introduction)
-> * [Meet the Team]
+> * [Meet AllInOne Team]
 > * [Be Careful !]
 > * [Uploading dataset]
