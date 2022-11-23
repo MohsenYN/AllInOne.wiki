@@ -1,6 +1,6 @@
 **AllInOne**
 
-Welcome
+[Welcome](https://github.com/MohsenYN/AllInOne/wiki)
 
 [Introduction](https://github.com/MohsenYN/AllInOne/wiki/Introduction)
 
