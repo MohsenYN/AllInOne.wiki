@@ -57,3 +57,9 @@ AllInone uses different R packages, including:
 * readxl
 * waiter
 * glmnet
+
+
+[Going Home](https://github.com/MohsenYN/AllInOne/wiki)
+
+Meet our Team
+
