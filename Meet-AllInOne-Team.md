@@ -27,7 +27,7 @@ To add to his extensive volunteer work Mohsen was a U of G Judicial Committee me
 
 “Mohsen truly exemplifies all that the D.F. Forster Medal seeks to award,” adds Hallett. "He has demonstrated excellence of the highest caliber in his academic and research activities, and through his extensive service activities Mohsen has demonstrated impressive qualities of leadership and citizenship, as he strives to advance the academic and social goals of graduate students, and advocates for increased diversity and recognition of the unique needs and experiences of others." 
 
-From [OAC Website] (https://www.uoguelph.ca/oac/news/plant-agriculture-student-receives-top-graduate-convocation-award)
+From [OAC](https://www.uoguelph.ca/oac/news/plant-agriculture-student-receives-top-graduate-convocation-award)
 
 ## Ali Rahimi
 
