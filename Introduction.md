@@ -62,5 +62,5 @@ AllInone uses different R packages, including:
 
 [Going Home](https://github.com/MohsenYN/AllInOne/wiki)
 
-[Meet AllInOne Team]()
+[Meet AllInOne Team](https://github.com/MohsenYN/AllInOne/wiki/Meet-AllInOne-Team)
 
