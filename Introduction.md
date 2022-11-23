@@ -17,12 +17,13 @@ Pre-processing steps in AllInone can be summarized as
 
 
 AllInone uses different R packages, including:
+
 * mice
 * VIM
 * lme4
 * bestNormalize
 * config
-* golem (>= 0.3.4),
+* golem
 * pkgload
 * tidyverse
 * dplyr
@@ -32,9 +33,9 @@ AllInone uses different R packages, including:
 * VIM
 * data.table
 * shiny
-* shinydashboard (>= 0.7.2)
-* shinydisconnect (>= 0.1.0)
-* shinyjs (>= 2.1.0)
+* shinydashboard
+* shinydisconnect
+* shinyjs
 * ggpubr
 * forcats
 * tidyr
