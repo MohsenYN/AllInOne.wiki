@@ -2,11 +2,58 @@
 
 The AllInOne is an open-Source, R-Shiny user interface package designed in the [Plant Agriculture](https://www.plant.uoguelph.ca/) department at the [University of Guelph](https://www.uoguelph.ca) to provide a broad range of pre-processing analysis features for phenotypic datasets. 
 
-This app uses different R packages, including:
+Pre-processing steps in AllInone can be summarized as 
+1) changing the structure of the dataset
+2) detecting missing patterns in the dataset 
+3) imputing missing data using different statistical methods 
+4) data visualization in order to check data patterns and distribution 
+5) detecting and refining outliers using quantile and/or cook’s distance methods 
+6) estimating correlations among dependant variables and with and within independent variables 
+7) normalizing data based on the optimum normalization methods for a given dataset 
+8) estimating heritability and conducting spatial analysis 
+9) calculating best linear unbiased prediction (BLUP) or/and best linear unbiased estimator (BLUE)
+10) enabling plant scientists to use different packages simultaneously in an interactive environment
+11) allowing plant scientists to edit, organize, subset, and sort datasets in a live mode
+
+
+AllInone uses different R packages, including:
 * mice
 * VIM
 * lme4
 * bestNormalize
-* etc.
-
-to enable plant scientists to use all the mentioned packages simultaneously in an interactive environment. Furthermore, it allows plant scientists to edit, organize, subset, and sort datasets in a live mode.
+* config
+* golem (>= 0.3.4),
+* pkgload
+* tidyverse
+* dplyr
+* ggplot2
+* DT
+* lme4
+* VIM
+* data.table
+* shiny
+* shinydashboard (>= 0.7.2)
+* shinydisconnect (>= 0.1.0)
+* shinyjs (>= 2.1.0)
+* ggpubr
+* forcats
+* tidyr
+* stringr
+* purrr
+* tibble
+* glue
+* stats
+* finalfit
+* naniar
+* corrplot
+* RColorBrewer
+* gridExtra
+* mice
+* bestNormalize
+* MASS
+* car
+* usethis
+* testthat
+* readxl
+* waiter
+* glmnet
