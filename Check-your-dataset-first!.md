@@ -15,3 +15,16 @@
 * #### 'NA,."
 ![Dataset3](https://user-images.githubusercontent.com/54818071/203829933-12a978df-3701-48a0-924e-dca35703dc98.PNG)
 
+> ### Correct dataset:
+![Dataset4](https://user-images.githubusercontent.com/54818071/203831813-9124e861-e6ef-41f3-8125-f3a6a4d2eb8c.PNG)
+
+* ## Spaces in column names are not allowed.
+
+> ### Example of uncorrected dataset:
+
+![Dataset5](https://user-images.githubusercontent.com/54818071/203832697-b86fb099-5359-4db9-91b4-3645db7383b2.PNG)
+
+> ### Correct dataset:
+
+![Dataset6](https://user-images.githubusercontent.com/54818071/203832728-bb19b77d-b4cd-46cc-96c7-a986c64bc2fe.PNG)
+
