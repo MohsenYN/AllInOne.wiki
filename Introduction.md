@@ -60,7 +60,7 @@ AllInone uses different R packages, including:
 * glmnet
 
 
-[Going Home](https://github.com/MohsenYN/AllInOne/wiki)
+[Home](https://github.com/MohsenYN/AllInOne/wiki)
 
 [Meet AllInOne Team](https://github.com/MohsenYN/AllInOne/wiki/Meet-AllInOne-Team)
 
