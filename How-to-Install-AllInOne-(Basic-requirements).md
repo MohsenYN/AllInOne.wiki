@@ -37,4 +37,4 @@
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
 
-[Check Your Dataset First!](https://github.com/MohsenYN/AllInOne/wiki/Check-your-dataset-first!)
+[How to Install AllInOne (Install AllInOne)](https://github.com/MohsenYN/AllInOne/wiki/How-to-Install-AllInOne-(Install-AllInOne))
