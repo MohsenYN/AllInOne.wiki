@@ -1,6 +1,6 @@
 # Meet AllInOne Team
 
-![Meet the AllInOne team](https://github.com/MohsenYN/TeamWiki/blob/main/Team.png)
+![](https://github.com/MohsenYN/TeamWiki/blob/main/Team.png)
 
 ## Mohsen Yoosefzadeh Najafabadi
 ![](https://www.plant.uoguelph.ca/sites/default/files/Mohsen%20Yoosefzadeh%20Najafabadi.jpg)
