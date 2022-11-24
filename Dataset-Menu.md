@@ -74,4 +74,4 @@ The dataset will be saved as .csv file.
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
 
-
+[Summary](https://github.com/MohsenYN/AllInOne/wiki/Dataset-Menu)
