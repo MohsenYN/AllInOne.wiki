@@ -31,7 +31,7 @@ A wide range of datasets can be easily uploaded in AllInOne. AllInOne now works 
 
 After uploading the dataset, you need to let AllInOne know what are independent/factor and dependent/response variables. 
 
-You can do it by clicking on Select Variables bottom:
+You can do it by clicking on Select Variables button:
 
 ![datamenu4](https://user-images.githubusercontent.com/54818071/203844178-4554d3eb-7635-4d58-bc92-4cfe2d7130b9.PNG)
 
@@ -41,7 +41,7 @@ Do you want to have an interaction between two independent/factor variables?
 
 We know most of the time, breeders are interested to have an Environment column which is the interaction between Year and Location (Year*Location).
 
-You can make an interaction by clicking on Create Interaction bottom:
+You can make an interaction by clicking on Create Interaction button:
 
 ![datamenu5](https://user-images.githubusercontent.com/54818071/203844552-e2bc9b6a-9514-464c-8922-cdf258f3a1dc.PNG)
 
@@ -54,7 +54,7 @@ Then you will see the interaction column in your dataset:
 
 We are sure you would like to subset your dataset for different purposes. 
 
-You can do it by clicking on the Subset Dataset bottom:
+You can do it by clicking on the Subset Dataset button:
 
 ![datamenu8](https://user-images.githubusercontent.com/54818071/203845738-5f9a1dbd-e68c-4986-9009-bf4f36ffc756.PNG)
 
@@ -68,7 +68,7 @@ Select levels you want to keep:
 
 * ## Save As
 
-You can save the shown dataset anytime by clicking on Save As bottom.
+You can save the shown dataset anytime by clicking on Save As button.
 
 The dataset will be saved as .csv file.
 
