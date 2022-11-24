@@ -68,11 +68,23 @@ You can detect outliers in your dataset by selecting the outlier Detection optio
 
 
 ### Cook's Distance
+* Most of the codes for Cook's distances are extracted from [here](https://cran.r-project.org/web/packages/olsrr/vignettes/influence_measures.html#:~:text=Cook's%20distance%20was%20introduced%20by,y%20value%20of%20the%20observation.) with some level of modifications.
+* From the Cook's Distance menu, you can detect outliers based on different independent/factor variables.
+* Note: You can detect outliers for one dependant/response variable at a time.
 
 ![outlier2](https://user-images.githubusercontent.com/54818071/203853740-278b8995-f0a8-49d2-87a3-ca6704539bc1.PNG)
 
+#### Results
 
+![outlier8](https://user-images.githubusercontent.com/54818071/203858888-b38e2fc5-ca3b-4077-8c59-ac7cb1645aae.PNG)
 
+![outlier9](https://user-images.githubusercontent.com/54818071/203859216-28116771-f33b-49ca-874a-9855149189aa.PNG)
+
+![outlier10](https://user-images.githubusercontent.com/54818071/203859217-71ef1f69-f74b-4268-bf58-d5cefe3d6c6b.PNG)
+
+![outlier11](https://user-images.githubusercontent.com/54818071/203859218-27c5fa5d-cafc-4251-9414-c6f2fe419e5a.PNG)
+
+* For more information, please visit [here](https://cran.r-project.org/web/packages/olsrr/vignettes/influence_measures.html#:~:text=Cook's%20distance%20was%20introduced%20by,y%20value%20of%20the%20observation.).
 
 
 
