@@ -9,3 +9,10 @@
 > * [Check Your Dataset First!](https://github.com/MohsenYN/AllInOne/wiki/Check-your-dataset-first!)
 > * [Dataset Menu](https://github.com/MohsenYN/AllInOne/wiki/Dataset-Menu)
 > * [Summary and Structure](https://github.com/MohsenYN/AllInOne/wiki/Summary-and-Structure)
+> * [How to Install AllInOne](https://github.com/MohsenYN/AllInOne/wiki/How-to-Install-AllInOne)
+> * 
+> * 
+> * 
+> * 
+> * 
+> * 
