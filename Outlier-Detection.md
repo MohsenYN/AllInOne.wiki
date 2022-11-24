@@ -33,15 +33,38 @@ You can detect outliers in your dataset by selecting the outlier Detection optio
 
 ### Quantile
 
-![outlier1](https://user-images.githubusercontent.com/54818071/203854959-e5ba2e8b-2ed3-4d8b-9453-e61d9ffa2b2b.PNG)
-
 * From the quantile menu, you can detect outliers based on each independent/factor variable.
 * In addition, you can change the lower (Q1) quartile and upper quartile (Q3) percentiles.
 
+![outlier1](https://user-images.githubusercontent.com/54818071/203854959-e5ba2e8b-2ed3-4d8b-9453-e61d9ffa2b2b.PNG)
+
+
 #### Results
 
-After clicking on the Run button, you will face a message indicating the number of outliers detected in your dataset. 
+* After clicking on the Run button, you will face a message indicating the number of outliers detected in your dataset.
+* Rows containing outliers are highlighted in the table.
+* Now you can see more options on the left side of the app.
 
+> You can select the row of the outlier by 'Select Outlier' option:
+
+![outlier3](https://user-images.githubusercontent.com/54818071/203856397-88fc0b47-ac89-49a7-90ae-0666cb437990.PNG)
+
+
+> You can filter the row of the outlier based on another independent/factor variable:
+
+![outlier4](https://user-images.githubusercontent.com/54818071/203856484-76e9caa4-7f79-467e-aabe-8a22749dd620.PNG)
+
+> You can also change the outlier value here:
+
+![outlier5](https://user-images.githubusercontent.com/54818071/203856548-ba3ef04a-5c46-491c-a938-65771ae41f68.png)
+
+> You have an option of removing all detected outliers using the Auto Refine Outliers button:
+
+![outlier6](https://user-images.githubusercontent.com/54818071/203856761-49098700-11a3-4e0c-9030-251347638939.PNG)
+
+> AllInOne automatically creates boxplots for you, click on the See Plots or go to the Results bar, and select Outlier from the Results folder:
+
+![outlier7](https://user-images.githubusercontent.com/54818071/203857334-58bee00b-fa11-48ca-ab2e-015e8fee5180.PNG)
 
 
 ### Cook's Distance
