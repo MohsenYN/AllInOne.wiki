@@ -19,3 +19,4 @@ AllInOne uses the summary and str functions as two separate menus to show the su
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
 
+[Outlier Detection](https://github.com/MohsenYN/AllInOne/wiki/Outlier-Detection)
