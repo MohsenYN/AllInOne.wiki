@@ -11,7 +11,7 @@
 > * [Check Your Dataset First!](https://github.com/MohsenYN/AllInOne/wiki/Check-your-dataset-first!)
 > * [Dataset Menu](https://github.com/MohsenYN/AllInOne/wiki/Dataset-Menu)
 > * [Summary and Structure](https://github.com/MohsenYN/AllInOne/wiki/Summary-and-Structure)
-> * 
+> * [Outlier Detection](https://github.com/MohsenYN/AllInOne/wiki/Outlier-Detection)
 > * 
 > * 
 > * 
