@@ -52,4 +52,4 @@ From [CSGA](https://seedgrowers.ca/istvan-rajcan-honorary-life-award-recipient-2
 
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
-[WWW]
+[Check Your Dataset First!](https://github.com/MohsenYN/AllInOne/wiki/Check-your-dataset-first!)
