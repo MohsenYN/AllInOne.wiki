@@ -8,7 +8,7 @@ AllInOne uses the summary and str functions as two separate menus to show the su
 
 * ## Structure:
 
-![Summary2](https://user-images.githubusercontent.com/54818071/203847030-b1116387-d3a7-482b-a025-50e8f44ed6a2.PNG)
+![Summary2](https://user-images.githubusercontent.com/54818071/203847703-42a2f79e-e6f8-45d8-8c28-285e5437bd54.PNG)
 
 In order to change the structure of a variable, you can use the following options:
 
