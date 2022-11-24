@@ -32,3 +32,5 @@
 
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
+
+[Data Visualization](https://github.com/MohsenYN/AllInOne/wiki/Data-Visualization)
