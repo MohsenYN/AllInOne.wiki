@@ -8,7 +8,7 @@
 
 [How to Install AllInOne (Basic requirements)](https://github.com/MohsenYN/AllInOne/wiki/How-to-Install-AllInOne-(Basic-requirements))
 
-[Install AllInOne](https://github.com/MohsenYN/AllInOne/wiki/How-to-Install-AllInOne-(Install-AllInOne))
+[How to Install AllInOne (Install AllInOne)](https://github.com/MohsenYN/AllInOne/wiki/How-to-Install-AllInOne-(Install-AllInOne))
 
 [Check Your Dataset First!](https://github.com/MohsenYN/AllInOne/wiki/Check-your-dataset-first!)
 
