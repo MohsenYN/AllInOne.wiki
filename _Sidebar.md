@@ -6,6 +6,8 @@
 
 [Meet AllInOne Team](https://github.com/MohsenYN/AllInOne/wiki/Meet-AllInOne-Team)
 
+[How to Install AllInOne](https://github.com/MohsenYN/AllInOne/wiki/How-to-Install-AllInOne)
+
 [Check Your Dataset First!](https://github.com/MohsenYN/AllInOne/wiki/Check-your-dataset-first!)
 
 [Dataset Menu](https://github.com/MohsenYN/AllInOne/wiki/Dataset-Menu)
