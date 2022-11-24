@@ -20,10 +20,13 @@
 
 [Missing Data Handler](https://github.com/MohsenYN/AllInOne/wiki/Missing-Data-Handler)
 
-[]
+[Data Visualization](https://github.com/MohsenYN/AllInOne/wiki/Data-Visualization)
 
-[]
+[Correlation](https://github.com/MohsenYN/AllInOne/wiki/Correlation)
 
+[Normalization](https://github.com/MohsenYN/AllInOne/wiki/Normalization)
+
+[Variance Analysis](https://github.com/MohsenYN/AllInOne/wiki/Variance-Analysis)
 
 
 
