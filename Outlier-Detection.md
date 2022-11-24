@@ -90,4 +90,4 @@ You can detect outliers in your dataset by selecting the outlier Detection optio
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
 
-[Summary and Structure](https://github.com/MohsenYN/AllInOne/wiki/Summary-and-Structure)
+[Missing Data Handler](https://github.com/MohsenYN/AllInOne/wiki/Missing-Data-Handler)
