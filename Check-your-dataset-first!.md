@@ -28,3 +28,5 @@
 
 ![Dataset6](https://user-images.githubusercontent.com/54818071/203832728-bb19b77d-b4cd-46cc-96c7-a986c64bc2fe.PNG)
 
+* ## Spaces in column names are not allowed.
+
