@@ -10,4 +10,4 @@
 
 [Dataset Menu](https://github.com/MohsenYN/AllInOne/wiki/Dataset-Menu)
 
-[Summary](https://github.com/MohsenYN/AllInOne/wiki/Summary)
+[Summary and Structure](https://github.com/MohsenYN/AllInOne/wiki/Summary)
