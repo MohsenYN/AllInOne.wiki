@@ -29,6 +29,28 @@
 
 #### Impute Missing Value
 
+AllInOne uses the power of the [mice](https://github.com/amices/mice) package to impute the missing data points using the following imputation methods:
+
+* Remove Missing Point
+* Predictive mean matching
+* Weighted predictive mean matching
+* Random sample from observed values'
+* Classification and regression trees
+* Random forest imputations
+* Unconditional mean imputation
+* Bayesian linear regression
+* Linear regression ignoring model error
+* Linear regression using bootstrap
+* Linear regression predicted values
+* Lasso linear regression
+* Lasso select and linear regression
+
+
+
+
+
+
+
 
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
