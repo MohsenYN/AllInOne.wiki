@@ -72,5 +72,6 @@ You can save the shown dataset anytime by clicking on Save As bottom.
 
 The dataset will be saved as .csv file.
 
+[Home](https://github.com/MohsenYN/AllInOne/wiki)
 
 
