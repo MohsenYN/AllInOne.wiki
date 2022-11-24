@@ -34,7 +34,7 @@ From [OAC](https://www.uoguelph.ca/oac/news/plant-agriculture-student-receives-t
 
 ## Istvan Rajcan
 
-![](https://github.com/MohsenYN/TeamWiki/blob/main/Istvan%20Rajcan.jpg)
+![Istvan Rajcan](https://user-images.githubusercontent.com/54818071/203829442-e720362d-172c-4043-8bfe-6eb937740ac4.jpg)
 
 Istvan Rajcan was born and raised in Novi Sad, Serbia. While he didn’t grow up on a farm, he always enjoyed nature and working in his grandparents’ garden. He also always loved biology and was particularly interested in genetics, even as early as elementary school. 
 
