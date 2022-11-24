@@ -18,6 +18,11 @@
 
 [Outlier Detection](https://github.com/MohsenYN/AllInOne/wiki/Outlier-Detection)
 
+[Missing Data Handler](https://github.com/MohsenYN/AllInOne/wiki/Missing-Data-Handler)
+
+[]
+
+[]
 
 
 
