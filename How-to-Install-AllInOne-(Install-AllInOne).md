@@ -1,0 +1,1 @@
+[How to Install AllInOne (Basic requirements)](https://github.com/MohsenYN/AllInOne/wiki/How-to-Install-AllInOne-(Basic-requirements))
