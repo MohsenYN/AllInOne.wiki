@@ -53,4 +53,4 @@ From [CSGA](https://seedgrowers.ca/istvan-rajcan-honorary-life-award-recipient-2
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
 
-[How to Install AllInOne](https://github.com/MohsenYN/AllInOne/wiki/How-to-Install-AllInOne)
+[How to Install AllInOne (Basic requirements)](https://github.com/MohsenYN/AllInOne/wiki/How-to-Install-AllInOne-(Basic-requirements))
