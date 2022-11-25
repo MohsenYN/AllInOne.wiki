@@ -29,8 +29,11 @@ To add to his extensive volunteer work Mohsen was a U of G Judicial Committee me
 
 From [OAC](https://www.uoguelph.ca/oac/news/plant-agriculture-student-receives-top-graduate-convocation-award)
 
-## Ali Rahimi
+## Ali Heidari
 
+Ali Heidari was born and raised in Tehran, Iran. He did his bachelor's at the Technical and Vocational University of Tehran, Iran focusing on software engineering. Meanwhile, he had contributed to programming fields and worked as a programmer in some cutting-edge companies.
+
+As he was interested in Biology, he decided to pursue his education in the Bioinformatics field to imply his programming knowledge to biology science and to contribute to this space. Then, he received his master's from the University of Science and Culture Tehran, Iran in Bioinformatics.
 
 ## Istvan Rajcan
 
