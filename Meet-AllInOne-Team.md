@@ -5,7 +5,7 @@
 ## Mohsen Yoosefzadeh Najafabadi
 ![](https://www.plant.uoguelph.ca/sites/default/files/Mohsen%20Yoosefzadeh%20Najafabadi.jpg)
 
-Mohsen Yoosefzadeh Najafabadi was born and raised in Najafabad, Isfahan, Iran. He did his bachelor's and master's at the University of Tehran, Iran focusing on Horticultural Sciences, and received his Ph.D. from the University of Guelph working in Plant breeding and computational biology area. Mohsen excelled academically and significantly contributed to research and improving life at U of G. 
+[Mohsen Yoosefzadeh Najafabadi](https://scholar.google.ca/citations?user=WJs0cQ0AAAAJ&hl=en) was born and raised in Najafabad, Isfahan, Iran. He did his bachelor's and master's at the University of Tehran, Iran focusing on Horticultural Sciences, and received his Ph.D. from the University of Guelph working in Plant breeding and computational biology area. Mohsen excelled academically and significantly contributed to research and improving life at U of G. 
 
 "Mohsen is an outstanding graduate student and young researcher who has excellent academic records as an undergraduate and a graduate student," says Eskandari. "I have found him to be an intelligent and self-motivated student who excels at motivating and guiding other members of his team."
 
