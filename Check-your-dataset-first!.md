@@ -1,6 +1,6 @@
 # Before uploading your dataset to AllInOne:
 
-* ## Make sure that you should leave all the missing data points empty (not filled with "." or "NA", etc.).
+* ## Make sure that you leave all the missing data points empty (not filled with "." or "NA", etc.).
 
 > ### Example of uncorrected dataset:
 
@@ -16,6 +16,9 @@
 ![Dataset3](https://user-images.githubusercontent.com/54818071/203829933-12a978df-3701-48a0-924e-dca35703dc98.PNG)
 
 > ### Correct dataset:
+
+![image](https://user-images.githubusercontent.com/54818071/204384026-1557cd71-2547-466a-9272-04f969fdc8b3.png)
+
 ![Dataset4](https://user-images.githubusercontent.com/54818071/203831813-9124e861-e6ef-41f3-8125-f3a6a4d2eb8c.PNG)
 
 * ## Spaces in column names are not allowed.
