@@ -31,6 +31,8 @@ From [OAC](https://www.uoguelph.ca/oac/news/plant-agriculture-student-receives-t
 
 ## Ali Heidari
 
+![423fc7e5-defe-44a2-8d88-f1beee6cb7fe](https://user-images.githubusercontent.com/54818071/204382511-7bee2510-099f-4f51-bf8e-456e8a7fd86b.jpg)
+
 Ali Heidari was born and raised in Tehran, Iran. He did his bachelor's at the Technical and Vocational University of Tehran, Iran focusing on software engineering. Meanwhile, he had contributed to programming fields and worked as a programmer in some cutting-edge companies.
 
 As he was interested in Biology, he decided to pursue his education in the Bioinformatics field to imply his programming knowledge to biology science and to contribute to this space. Then, he received his master's from the University of Science and Culture Tehran, Iran in Bioinformatics.
