@@ -123,7 +123,7 @@ In addition to the results mentioned above,
 
 ![Untitled -- Raw Value ( Yield )](https://user-images.githubusercontent.com/54818071/204376753-334ccd3e-c9c5-4633-81eb-bec33b66f325.png)
 
-* Anova table (Random effects):
+* Anova table (Random effect):
 
 ![image](https://user-images.githubusercontent.com/54818071/204376861-297433f4-00c5-42a1-b1c1-72832b399908.png)
 
@@ -142,7 +142,7 @@ In addition to the summary of the model,
 
 * Variance Proportion (Plot):
 
-![Untitled -- Variance Porportion](https://user-images.githubusercontent.com/54818071/204377564-a8aa72aa-f71a-4c12-8d27-a65da0495c5b.png)
+![Untitled -- Variance Porportion](https://user-images.githubusercontent.com/54818071/204380757-132d79d6-6445-4b1f-b704-90bd03afe9d2.png)
 
 * Variance Proportion (Table):
 
