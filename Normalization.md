@@ -15,24 +15,39 @@ Here in AllInOne, we tried to use [bestNormalize](https://cran.r-project.org/web
 
 ### Results
 
-* ##### Density plot (before and after normalization):
+* ##### Density plot, before (left) and after (right) normalization process:
 
 
-![Norm3](https://user-images.githubusercontent.com/54818071/204346951-55a750e3-d267-423d-a43a-3abb287079e2.png)
+![Norm3](https://user-images.githubusercontent.com/54818071/204349137-01cf8d0c-d7b3-451f-a5f7-57f93e5aa6ec.png)
 
 
+* ##### Quartile plot, before (left) and after (right) normalization process:
+A Q–Q plot is a plot based on estimates (X-axis) and observed (Y-axis) quantiles for the selected dependant/response variable. 
 
 
+![norm4](https://user-images.githubusercontent.com/54818071/204349154-93fb5e4b-0277-4f08-92a5-d23d34983010.png)
 
+* ##### Performance of the tested normalization methods:
 
+The normality plot is the visualizing out-of-sample estimates of normality. The [bestNormalize](https://cran.r-project.org/web/packages/bestNormalize/vignettes/bestNormalize.html#the-lambert-w-x-f-transformation) function will save the estimated normality statistics that it obtained for each fold and repeat of cross-validation. Users can visualize these relatively easily, which may give some insight into how much the transformation is truly preferred by the normality statistic, or if it doesn’t matter so much as which transformation is chosen. 
 
+![norm5](https://user-images.githubusercontent.com/54818071/204349623-bb1a1f54-5110-42b2-a5a6-aa8e4fae4e3c.png)
 
+More information about each method are available [here](https://cran.r-project.org/web/packages/bestNormalize/vignettes/bestNormalize.html#examples).
 
+##### In the current version of AllInOne, four of the most common normalization methods (arcsinh, Box Cox, Yeo-Johnson, and OrderNorm) will be selected for the further steps:
 
+* ##### Performance of the selected four normalization methods:
 
+Below you can see the original distribution (left) and the new distribution (right) of the selected dependant/response variable based on the selected four normalization methods.
 
+![norm6](https://user-images.githubusercontent.com/54818071/204354279-dc2b16f5-56ff-4e74-a56f-d8b73d7d9f1a.png)
 
+* ##### Best normalization trasnformation:
 
+The [bestNormalize](https://cran.r-project.org/web/packages/bestNormalize/vignettes/bestNormalize.html#the-lambert-w-x-f-transformation) function selects the best transformation according to the Pearson P statistic (divided by its degrees of freedom), as calculated by the nortest package. There are a variety of normality tests, but the benefit of the Pearson P / df is that it is a relatively interpretable goodness of fit test, and the ratio P / df can be compared between transformations as an absolute measure of the departure from normality (if the data follows close to a normal distribution, this ratio will be close to 1). The transformation whose transformed values fit normality the closest according to this statistic (or equivalently, this ratio), is selected by bestNormalize [(more ...)](https://cran.r-project.org/web/packages/bestNormalize/vignettes/bestNormalize.html#examples)..
+
+![norm7](https://user-images.githubusercontent.com/54818071/204354667-f21f879a-0c39-461e-abba-a021f7150a42.png)
 
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
