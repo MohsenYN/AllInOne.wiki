@@ -14,7 +14,7 @@ AllInOne uses the summary and str functions as two separate menus to show the su
 
 ![Summary3](https://user-images.githubusercontent.com/54818071/203847490-897cc03c-5e1e-4efe-b5c1-111945059e5e.PNG)
 
-* Change the structure of the column to a numeric, factor, or character.
+* Change the structure of a column to numeric, factor, or character.
 
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
