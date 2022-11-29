@@ -35,14 +35,19 @@ Spatial analysis is an important analysis method used to correct the possible sp
 * Raw Value
 Here, you can see the raw value of the selected dependent/response variable based on the row and column number:
 
+![Untitled -- Spatial analysis -- Raw Value ( Yield )](https://user-images.githubusercontent.com/54818071/204568196-0f252ba1-66d9-40fd-9c66-c86c915fa200.png)
+
 
 * Fitted Value
 Here, you can see the fitted value of the selected dependent/response variable based on the row and column number:
+
+![Untitled -- Spatial analysis -- Fitted Value ( Yield )](https://user-images.githubusercontent.com/54818071/204568226-954127cb-74ab-43a0-b6d3-92e277b2be42.png)
 
 
 * Residual Value
 Here, you can see the residual value of the selected dependent/response variable based on the row and column number:
 
+![Untitled -- Spatial analysis -- Residual Value ( Yield )](https://user-images.githubusercontent.com/54818071/204568265-a9530779-f66a-42ef-b7c7-9ff39efd2dda.png)
 
 In addition, Spatial analysis results are available in two tables: 
 
