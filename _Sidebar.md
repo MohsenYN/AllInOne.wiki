@@ -14,7 +14,7 @@
 
 [Dataset Menu](https://github.com/MohsenYN/AllInOne/wiki/Dataset-Menu)
 
-[AllInOne Assist](https://github.com/MohsenYN/AllInOne/wiki/Summary-and-Structure)
+[AllInOne Assist](https://github.com/MohsenYN/AllInOne/wiki/AllInOne-Assist)
 
 [Outlier Detection](https://github.com/MohsenYN/AllInOne/wiki/Outlier-Detection)
 
