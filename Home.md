@@ -10,7 +10,7 @@
 > * [How to Install AllInOne (Install AllInOne)](https://github.com/MohsenYN/AllInOne/wiki/How-to-Install-AllInOne-(Install-AllInOne))
 > * [Check Your Dataset First!](https://github.com/MohsenYN/AllInOne/wiki/Check-your-dataset-first!)
 > * [Dataset Menu](https://github.com/MohsenYN/AllInOne/wiki/Dataset-Menu)
-> * [Summary and Structure](https://github.com/MohsenYN/AllInOne/wiki/Summary-and-Structure)
+> * [AllInOne Assist](https://github.com/MohsenYN/AllInOne/wiki/Summary-and-Structure)
 > * [Outlier Detection](https://github.com/MohsenYN/AllInOne/wiki/Outlier-Detection)
 > * [Missing Data Handler](https://github.com/MohsenYN/AllInOne/wiki/Missing-Data-Handler)
 > * [Data Visualization](https://github.com/MohsenYN/AllInOne/wiki/Data-Visualization)
