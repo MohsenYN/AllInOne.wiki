@@ -1,4 +1,4 @@
-# Summary and Structure
+# AllInOne Assist
 
 AllInOne uses the summary and str functions as two separate menus to show the summary and the structure of the uploaded dataset:
 
