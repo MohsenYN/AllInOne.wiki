@@ -77,14 +77,14 @@ Here, the blue plot shows the observed data, and the red plot shows the density 
 
 ##### Mean of the imputed variables based on the number of multiple imputations:
 
-Here, plots on the right side are the mean and the left plots are the standard deviation (SD) of the response/dependent variables. Each color represents the number of imputations and Y-axis is the response/dependent variable. Basically, the mean of the predicted data points along with its SD value can be seen in each imputation set.
+Here, plots on the left side are the mean, and the right plots are the standard deviation (SD) of the response/dependent variables. Each color represents the number of imputations, and Y-axis is the response/dependent variable. Basically, the mean of the predicted data points, along with its SD value, can be seen in each imputation set.
 
 ![Untitled -- Mean of the imputed variables based on the number of multiple imputations  ](https://user-images.githubusercontent.com/54818071/204049832-735ae4fa-e912-471d-8054-ec5fd23231ed.png)
 
 
 ##### Strip plot based on the number of multiple imputations:
 
-Here, the X-axis is the number of imputations and Y-axis is the response/dependent variable. the blue dots show the observed data, and the red dots show the predicted data points.
+Here, the X-axis is the number of imputations, and Y-axis is the response/dependent variable. the blue dots show the observed data, and the red dots show the predicted data points.
 
 ![Untitled -- Strip plot based on the number of multiple imputations  ](https://user-images.githubusercontent.com/54818071/204049836-9b030eca-71ac-46d1-9a9d-dbca6072ea61.png)
 
