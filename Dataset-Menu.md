@@ -70,4 +70,4 @@ The dataset will be saved as .csv file.
 
 [Home](https://github.com/MohsenYN/AllInOne/wiki)
 
-[AllInOne Assist](https://github.com/MohsenYN/AllInOne/wiki/Summary-and-Structure)
+[AllInOne Assist](https://github.com/MohsenYN/AllInOne/wiki/AllInOne-Assist)
