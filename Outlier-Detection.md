@@ -82,7 +82,7 @@ You can detect outliers in your dataset by selecting the outlier Detection optio
 
 ![outlier9](https://user-images.githubusercontent.com/54818071/203859216-28116771-f33b-49ca-874a-9855149189aa.PNG)
 
-**General rule of thumb is that D(i) > 4/n is a good threshold for determining highly influential points as outliers** 
+**In general, D(i) > 4/n would be an acceptable threshold for detecting outliers.** 
 
 ![outlier10](https://user-images.githubusercontent.com/54818071/203859217-71ef1f69-f74b-4268-bf58-d5cefe3d6c6b.PNG)
 
