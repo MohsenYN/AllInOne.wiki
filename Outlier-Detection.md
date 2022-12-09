@@ -17,6 +17,8 @@ In brief, box plot is created by calculating the:
 
 A point beyond an inner fence and an outer fence is named a mild and extreme outlier, respectively.
 
+[More...](https://towardsdatascience.com/why-1-5-in-iqr-method-of-outlier-detection-5d07fdc82097)
+
 ### Cook's distance
 
 Based on the article published in [Towards Data Science](https://towardsdatascience.com/identifying-outliers-in-linear-regression-cooks-distance-9e212e9136a), Cook’s Distance is an estimate of the influence of a data point. It takes into account both the leverage and residual of each observation.
