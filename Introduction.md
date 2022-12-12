@@ -8,7 +8,7 @@ Pre-processing steps in AllInone can be summarized as:
 2) Detecting missing patterns in the dataset 
 3) Imputing missing data using different statistical methods 
 4) Data visualization in order to check data patterns and distribution 
-5) Detecting and refining outliers using quartile and/or cook’s distance methods 
+5) Detecting and refining outliers using quantile and/or cook’s distance methods 
 6) Estimating correlations among dependent variables and with and within independent variables 
 7) Normalizing data based on the optimum normalization methods for a given dataset 
 8) Estimating heritability and conducting spatial analysis 
